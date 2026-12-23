@@ -1,0 +1,26 @@
+# Third-party data and pictures: local use only, do not republish (see NOTICE.md)
+data/external/
+data/*.npz
+assets/alphabet_chart.png
+assets/asl_alphabet_chart.png
+# The ASL templates may be shared, with the credits in NOTICE.md
+!data/templates_external_asl.npz
+
+# Your own recordings and settings
+settings.json
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+
+# Temporary check images
+reports/_*.png
+
+# macOS
+.DS_Store
+
+# Old copy of the code
+backup_before_redesign/
